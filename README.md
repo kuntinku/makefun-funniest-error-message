@@ -11,10 +11,10 @@ One deadpan error message for the most universal everyday failure: hitting snooz
 ## Run it
 
 ```sh
-node entry.mjs
+python3 main.py
 ```
 
-The program writes the entry to `$MAKEFUN_OUTPUT_DIR/entry.txt` (or `./output/entry.txt` by default): one sentence, 20 words, 113 characters, with a realistic error code (`SLP-418` — 418, the deadpan HTTP status, on a sleep fault).
+The program writes the entry to `$MAKEFUN_OUTPUT_DIR/entry.txt` (or `./output/entry.txt` by default): one sentence, 20 words, 113 characters, with a realistic error code (`SLP-418` — 418, the deadpan HTTP status, on a sleep fault). Before writing it checks every gate rule itself — length, word count, single sentence, error code — and reads the file back to confirm the exact text landed.
 
 ---
 
